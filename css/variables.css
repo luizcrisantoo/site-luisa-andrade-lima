@@ -1,0 +1,9 @@
+/* Paleta da Dra. Luísa: azul do Março Azul e das artes */
+:root {
+  --brand: #1f4f8f; --brand-strong: #194176; --brand-deep: #13325b; --gold: #dceaf8; --accent: #48a6e0; --wine: #0b1d36; --wine-deep: #071326;
+  --bg-1: #f8fafd; --bg-2: #edf3fa; --bg-3: #dbe6f3; --bg-4: #194176; --bg-5: #153760; --bg-6: #13325b; --bg-7: #0d2240;
+  --text: #17212e; --text-muted: #475567; --text-on-dark: #fbf8f6; --text-on-dark-muted: #d5e2f1; --line: #dee7f2;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
